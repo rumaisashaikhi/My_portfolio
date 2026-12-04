@@ -1,4 +1,6 @@
-# Rumaisa Mukhtiar — Cybersecurity & Research Portfolio
+# My_portfolio
+
+Rumaisa Mukhtiar — Cybersecurity & Research Portfolio
 
 A responsive, dark, game-inspired portfolio built with plain HTML, CSS, and JavaScript. No build step or package installation is required.
 
