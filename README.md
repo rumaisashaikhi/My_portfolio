@@ -2,7 +2,7 @@
 
 Rumaisa Mukhtiar — Cybersecurity & Research Portfolio
 
-A responsive, dark, game-inspired portfolio built with plain HTML, CSS, and JavaScript. No build step or package installation is required.
+A responsive cybersecurity portfolio with a restrained dark visual style, built with plain HTML, CSS, and JavaScript. No build step or package installation is required.
 
 ## Run locally
 
@@ -19,9 +19,7 @@ The page and avatar image use relative paths, so the project can be moved or hos
 
 ## Features
 
-- Move the avatar with WASD, arrow keys, or by clicking/tapping the game world.
-- Collect three stars to complete the quest and fill the XP meter.
-- Add, complete, and remove coding quests to earn Code XP; dashboard progress is saved in this browser.
+- Use a focused responsive navigation and a concise professional profile.
 - Search the project cards.
 - View estimated skill percentages in the Skill Tree.
 
