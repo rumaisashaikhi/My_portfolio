@@ -250,6 +250,23 @@ footer{border-top:1px solid #252f47;padding-top:24px}
   .contact .actions .btn{flex:1}
 }
 
+button.card{width:100%;font:inherit;text-align:left;color:inherit;cursor:pointer}
+.project-card,.detail-card{position:relative;display:flex;flex-direction:column;align-items:flex-start}
+.project-card h3,.detail-card h3{margin-top:12px}
+.project-card p,.detail-card p{margin-bottom:18px}
+.card-link{margin-top:auto;color:#9ca9d2;font-size:.76rem;font-weight:800}
+.card-link span{display:inline-grid;place-items:center;width:24px;height:24px;margin-left:6px;border:1px solid #3d4967;border-radius:7px;color:#dfe5f5}
+.project-card:focus-visible,.detail-card:focus-visible{outline:3px solid #9384ff;outline-offset:4px}
+.modal{backdrop-filter:blur(10px)}
+.modal.open{display:flex}
+.modal-open{overflow:hidden}
+.modal-box{position:relative;max-width:620px;border-width:1px;border-radius:14px;background:#111827}
+.modal-box h3{padding-right:60px;margin:10px 0 7px;font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:clamp(1.35rem,4vw,2rem);line-height:1.2}
+.close{border-width:1px;border-radius:8px}
+.modal-meta{color:#9ca9d2!important;font-size:.78rem;font-weight:800}
+.modal-actions{display:flex;align-items:center;margin-top:20px}
+.modal-status{padding:10px 12px;border:1px solid #39445f;border-radius:8px;color:#adb7cb;font-size:.76rem;font-weight:750}
+
 .skip-link{position:absolute;left:16px;top:-60px;z-index:100;padding:10px 14px;border-radius:8px;background:#fff;color:#342a78;font-weight:900;transition:top .2s}
 .skip-link:focus{top:12px}
 body{font-family:Inter,"Segoe UI",Arial,sans-serif}

@@ -20,6 +20,8 @@ The page and avatar image use relative paths, so the project can be moved or hos
 ## Features
 
 - Use a focused responsive navigation and a concise professional profile.
+- Open project and education/certification cards for structured details.
+- Use direct Email, GitHub, and LinkedIn contact links.
 - Search the project cards.
 - View estimated skill percentages in the Skill Tree.
 

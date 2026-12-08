@@ -95,14 +95,22 @@
   <div class="eyebrow">03 / PROJECTS</div><h2>Selected projects</h2><p class="sub">A selection of academic and independent work, with links and supporting material added as projects are published.</p>
   <div class="project-tools">
     <label for="projectSearch">Search projects</label>
-    <input id="projectSearch" type="search" placeholder="Try AI, SSH, zero trust…" autocomplete="off">
+    <input id="projectSearch" type="search" placeholder="Try AI, BERT, blockchain, IoT…" autocomplete="off">
     <span id="projectCount" role="status" aria-live="polite">Showing all 4 projects</span>
   </div>
   <div class="cards" id="projectGrid">
-    <article class="card project-card"><div class="tagline">FINAL YEAR PROJECT · PYTHON / DJANGO</div><h3>Video Content Rating & Profanity Detection System</h3><p>An academic project exploring automated video content assessment using NLP and speech-to-text, including detection of profanity and inappropriate language.</p></article>
-    <article class="card project-card"><div class="tagline">INDEPENDENT STUDY · 2026</div><h3>Zero Trust Architecture for Autonomous Vehicle Sensors</h3><p>Explores security scenarios involving GPS spoofing and LiDAR-related threats, with an autonomous-vehicle security monitoring concept.</p></article>
-    <article class="card project-card"><div class="tagline">SECURITY PROJECT</div><h3>SSH Honeypot</h3><p>A hands-on security project focused on observing suspicious connection attempts and understanding attacker behaviour in a controlled environment.</p></article>
-    <article class="card project-card"><div class="tagline">RESEARCH DIRECTION</div><h3>Secure Cloud IoT Environments</h3><p>Proposed research direction combining privacy-preserving authentication, blockchain concepts, and deep learning for cloud-connected IoT systems.</p></article>
+    <button class="card project-card" type="button" data-detail-type="project" data-title="AI-Based Video Content Rating and Profanity Detection System" data-label="FINAL YEAR PROJECT" data-meta="NLP · Speech-to-Text · Django · Python" data-description="An academic project that explores automated video content assessment using NLP and speech-to-text. The system aims to identify profanity and inappropriate language and present structured content ratings." aria-label="Open project: AI-Based Video Content Rating and Profanity Detection System">
+      <span class="tagline">FINAL YEAR PROJECT · NLP / DJANGO</span><h3>AI-Based Video Content Rating and Profanity Detection System</h3><p>NLP, Speech-to-Text, Django, Python</p><span class="card-link">View project <span>↗</span></span>
+    </button>
+    <button class="card project-card" type="button" data-detail-type="project" data-title="Zero Trust Architecture for Autonomous Vehicle Sensor Security" data-label="CYBERSECURITY PROJECT" data-meta="Cybersecurity · GPS Spoofing · LiDAR · Python" data-description="A security-focused project that examines GPS spoofing and LiDAR-related threats for autonomous vehicle sensors. It explores Zero Trust principles, trust verification, and defensive monitoring for connected vehicle environments." aria-label="Open project: Zero Trust Architecture for Autonomous Vehicle Sensor Security">
+      <span class="tagline">CYBERSECURITY PROJECT · ZERO TRUST</span><h3>Zero Trust Architecture for Autonomous Vehicle Sensor Security</h3><p>Cybersecurity, GPS Spoofing, LiDAR, Python</p><span class="card-link">View project <span>↗</span></span>
+    </button>
+    <button class="card project-card" type="button" data-detail-type="project" data-title="CyberBERT: Transformer-Based Cyber Threat Intelligence System" data-label="RESEARCH PROJECT" data-meta="Advanced NLP · BERT · Deep Learning · Threat Classification" data-description="A transformer-based cyber threat intelligence concept using BERT for advanced natural-language processing and automated threat classification. The project focuses on turning security text and threat descriptions into useful analytical categories." aria-label="Open project: CyberBERT: Transformer-Based Cyber Threat Intelligence System">
+      <span class="tagline">RESEARCH PROJECT · NLP / DEEP LEARNING</span><h3>CyberBERT: Transformer-Based Cyber Threat Intelligence System</h3><p>Advanced NLP, BERT, Deep Learning, Threat Classification</p><span class="card-link">View project <span>↗</span></span>
+    </button>
+    <button class="card project-card" type="button" data-detail-type="project" data-title="Blockchain-Based Privacy-Preserving Authentication for Secure Cloud IoT Environments" data-label="RESEARCH PROJECT" data-meta="Blockchain · Cloud Security · IoT · Authentication" data-description="A proposed research direction for privacy-preserving authentication across cloud-connected IoT environments. It combines blockchain concepts, identity protection, access control, and trust-aware system design." aria-label="Open project: Blockchain-Based Privacy-Preserving Authentication for Secure Cloud IoT Environments">
+      <span class="tagline">RESEARCH PROJECT · BLOCKCHAIN / IOT</span><h3>Blockchain-Based Privacy-Preserving Authentication for Secure Cloud IoT Environments</h3><p>Blockchain, Cloud Security, IoT, Authentication</p><span class="card-link">View project <span>↗</span></span>
+    </button>
   </div>
   <p class="empty-state" id="noProjects" hidden>No projects match that search. Try another keyword.</p>
 </section>
@@ -143,18 +151,20 @@
 <section class="section" id="education">
   <div class="eyebrow">06 / EDUCATION</div><h2>Education & certifications</h2>
   <div class="cards">
-    <article class="card"><div class="tagline">EDUCATION</div><h3>BS Information Technology</h3><p>Benazir Bhutto Shaheed University Lyari · 2022–2025<br>CGPA 3.37 / 4.00</p></article>
-    <article class="card"><div class="tagline">CERTIFICATIONS & TRAINING</div><h3>Professional development</h3><ul><li>ISC2 Certified in Cybersecurity (CC)</li><li>ISO/IEC 27001-related training</li><li>Google Prompting Essentials</li><li>Google Cybersecurity coursework</li></ul></article>
-    <article class="card"><div class="tagline">RECOGNITION</div><h3>Prime Minister's Youth Laptop Scheme</h3><p>2025</p></article>
+    <button class="card detail-card" type="button" data-detail-type="education" data-title="BS Information Technology" data-label="EDUCATION" data-meta="Benazir Bhutto Shaheed University Lyari · 2022–2025" data-description="Bachelor of Science in Information Technology. CGPA: 3.37 / 4.00."><span class="tagline">EDUCATION</span><h3>BS Information Technology</h3><p>Benazir Bhutto Shaheed University Lyari · 2022–2025<br>CGPA 3.37 / 4.00</p><span class="card-link">View details <span>↗</span></span></button>
+    <button class="card detail-card" type="button" data-detail-type="education" data-title="ISC2 Certified in Cybersecurity (CC)" data-label="CERTIFICATION" data-meta="ISC2" data-description="Certification listed in the professional profile. Official credential proof can be linked here once the certificate URL or credential document is available."><span class="tagline">CERTIFICATION</span><h3>ISC2 Certified in Cybersecurity (CC)</h3><p>Professional cybersecurity certification</p><span class="card-link">View proof details <span>↗</span></span></button>
+    <button class="card detail-card" type="button" data-detail-type="education" data-title="ISO/IEC 27001 Training" data-label="TRAINING" data-meta="Information Security Management" data-description="Training related to ISO/IEC 27001 and information security management. Supporting training documents can be added here when available."><span class="tagline">TRAINING</span><h3>ISO/IEC 27001-related training</h3><p>Information security management</p><span class="card-link">View details <span>↗</span></span></button>
+    <button class="card detail-card" type="button" data-detail-type="education" data-title="Google Professional Training" data-label="COURSEWORK" data-meta="Google" data-description="Google Prompting Essentials and Google Cybersecurity coursework. Official course completion links or certificates can be attached here."><span class="tagline">COURSEWORK</span><h3>Google Prompting Essentials & Cybersecurity</h3><p>Google training and coursework</p><span class="card-link">View certificates <span>↗</span></span></button>
+    <button class="card detail-card" type="button" data-detail-type="education" data-title="Prime Minister's Youth Laptop Scheme" data-label="RECOGNITION" data-meta="2025" data-description="Recipient recognition under the Prime Minister's Youth Laptop Scheme in 2025. Supporting award documentation can be linked here when available."><span class="tagline">RECOGNITION</span><h3>Prime Minister's Youth Laptop Scheme</h3><p>2025</p><span class="card-link">View details <span>↗</span></span></button>
   </div>
 </section>
 
 <section class="section" id="contact">
-  <div class="contact"><div><div class="eyebrow">07 / CONTACT</div><h2>Let’s talk.</h2><p class="sub">Open to cybersecurity opportunities, research discussions, graduate supervision enquiries, and professional collaboration.</p></div><div class="actions"><a class="btn" href="mailto:rumaisashaikh246@gmail.com">Email me</a><a class="btn secondary" href="https://github.com/rumaisashaikhi" target="_blank" rel="noreferrer">GitHub</a></div></div>
+  <div class="contact"><div><div class="eyebrow">07 / CONTACT</div><h2>Let’s talk.</h2><p class="sub">Open to cybersecurity opportunities, research discussions, graduate supervision enquiries, and professional collaboration.</p></div><div class="actions"><a class="btn" href="mailto:rumaisashaikh246@gmail.com" aria-label="Email Rumaisa">Email</a><a class="btn secondary" href="https://github.com/rumaisashaikhi" target="_blank" rel="noreferrer" aria-label="Visit Rumaisa's GitHub profile">GitHub</a><a class="btn secondary" href="https://www.linkedin.com/in/rumaisa-shaikh/" target="_blank" rel="noreferrer" aria-label="Visit Rumaisa's LinkedIn profile">LinkedIn</a></div></div>
 </section>
 <footer><span>© <span id="year"></span> Rumaisa Mukhtiar · Cybersecurity & Research</span><span>Built with curiosity and code.</span></footer>
 </main>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="close" id="closeModal">Close ✕</button><div class="eyebrow">PORTAL ACCESS</div><h3 id="modalTitle">Welcome</h3><p id="modalText"></p></div></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="close" id="closeModal" aria-label="Close details">Close <span aria-hidden="true">✕</span></button><div class="eyebrow" id="modalLabel">PROJECT DETAILS</div><h3 id="modalTitle">Welcome</h3><p class="modal-meta" id="modalMeta"></p><p id="modalText"></p><div class="modal-actions" id="modalActions"><a class="btn" href="https://github.com/rumaisashaikhi" target="_blank" rel="noreferrer">GitHub profile</a></div></div></div>
 <script>
 const CODE_QUEST_STORAGE_KEY='rumaisa-portfolio-code-quests-v1';
 const CODE_QUEST_XP=50;
@@ -335,7 +345,63 @@ projectSearch.addEventListener('input',()=>{
 });
 
 document.getElementById('year').textContent=new Date().getFullYear();
-const modal=document.getElementById('modal');document.getElementById('closeModal').onclick=()=>modal.classList.remove('open');modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+const modal=document.getElementById('modal');
+const modalLabel=document.getElementById('modalLabel');
+const modalTitle=document.getElementById('modalTitle');
+const modalMeta=document.getElementById('modalMeta');
+const modalText=document.getElementById('modalText');
+const modalActions=document.getElementById('modalActions');
+
+function closeDetails(){
+  modal.classList.remove('open');
+  document.body.classList.remove('modal-open');
+}
+
+function openDetails(card){
+  modalLabel.textContent=card.dataset.detailType==='project'
+    ? 'PROJECT DETAILS'
+    : 'ACADEMIC & PROFESSIONAL DETAILS';
+  modalTitle.textContent=card.dataset.title||card.querySelector('h3')?.textContent||'Details';
+  modalMeta.textContent=[card.dataset.label,card.dataset.meta].filter(Boolean).join(' · ');
+  modalText.textContent=card.dataset.description||
+    card.querySelector('p')?.textContent||
+    'Supporting details are available for this item.';
+
+  modalActions.replaceChildren();
+  const proofUrl=card.dataset.proofUrl;
+  if(proofUrl){
+    const proofLink=document.createElement('a');
+    proofLink.className='btn';
+    proofLink.href=proofUrl;
+    proofLink.target='_blank';
+    proofLink.rel='noreferrer';
+    proofLink.textContent='Open supporting proof';
+    modalActions.append(proofLink);
+  }else{
+    const status=document.createElement('span');
+    status.className='modal-status';
+    status.textContent=card.dataset.detailType==='project'
+      ? 'Project documentation: available to publish'
+      : 'Supporting proof: to be attached';
+    modalActions.append(status);
+  }
+
+  modal.classList.add('open');
+  document.body.classList.add('modal-open');
+  document.getElementById('closeModal').focus();
+}
+
+document.querySelectorAll('[data-detail-type]').forEach(card=>{
+  card.addEventListener('click',()=>openDetails(card));
+});
+
+document.getElementById('closeModal').addEventListener('click',closeDetails);
+modal.addEventListener('click',event=>{
+  if(event.target===modal) closeDetails();
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&modal.classList.contains('open')) closeDetails();
+});
 
 const navLinks=Array.from(document.querySelectorAll('nav a'));
 const observedSections=Array.from(document.querySelectorAll('main section[id]'));
