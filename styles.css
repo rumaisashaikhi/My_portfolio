@@ -277,6 +277,15 @@ button.card{width:100%;font:inherit;text-align:left;color:inherit;cursor:pointer
 .timeline .event:hover{border-color:#6978b4;transform:translateY(-2px)}
 .timeline .event:focus-visible{outline:3px solid #9384ff;outline-offset:4px}
 .timeline .event h3{margin:8px 0 6px}
+.contact-form{display:grid;gap:8px;margin-top:18px}
+.contact-form[hidden]{display:none}
+.contact-form label{margin-top:5px;color:#cbd3e5;font-size:.82rem;font-weight:750}
+.contact-form input,.contact-form textarea{width:100%;padding:11px 12px;border:1px solid #39445f;border-radius:8px;background:#0d1423;color:#f0f2ff;font:inherit}
+.contact-form textarea{resize:vertical;min-height:110px}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid #9384ff;outline-offset:2px}
+.contact-form .form-note{margin:5px 0 8px;color:#9da9c1;font-size:.78rem;line-height:1.55}
+.contact-form .btn{justify-self:start}
+@media(max-width:540px){.contact-form .btn{width:100%}}
 
 .skip-link{position:absolute;left:16px;top:-60px;z-index:100;padding:10px 14px;border-radius:8px;background:#fff;color:#342a78;font-weight:900;transition:top .2s}
 .skip-link:focus{top:12px}

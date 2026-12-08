@@ -164,7 +164,18 @@
 </section>
 <footer><span>© <span id="year"></span> Rumaisa Mukhtiar · Cybersecurity & Research</span><span>Built with curiosity and code.</span></footer>
 </main>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="close" id="closeModal" aria-label="Close details">Close <span aria-hidden="true">✕</span></button><div class="eyebrow" id="modalLabel">PROJECT DETAILS</div><h3 id="modalTitle">Welcome</h3><p class="modal-meta" id="modalMeta"></p><p id="modalText"></p><div class="modal-actions" id="modalActions"><a class="btn" href="https://github.com/rumaisashaikhi" target="_blank" rel="noreferrer">GitHub profile</a></div></div></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="close" id="closeModal" aria-label="Close details">Close <span aria-hidden="true">✕</span></button><div class="eyebrow" id="modalLabel">PROJECT DETAILS</div><h3 id="modalTitle">Welcome</h3><p class="modal-meta" id="modalMeta"></p><p id="modalText"></p><form class="contact-form" id="contactForm" hidden>
+  <label for="senderName">Your name</label>
+  <input id="senderName" name="name" type="text" autocomplete="name" maxlength="100" required>
+  <label for="senderEmail">Your email</label>
+  <input id="senderEmail" name="email" type="email" autocomplete="email" maxlength="254" required>
+  <label for="senderSubject">Subject</label>
+  <input id="senderSubject" name="subject" type="text" maxlength="150" required>
+  <label for="senderMessage">Message</label>
+  <textarea id="senderMessage" name="message" rows="5" maxlength="5000" required></textarea>
+  <p class="form-note">Send opens your email app with this message ready. You’ll need to press Send there.</p>
+  <button class="btn" type="submit">Continue to email app</button>
+</form><div class="modal-actions" id="modalActions"><a class="btn" href="https://github.com/rumaisashaikhi" target="_blank" rel="noreferrer">GitHub profile</a></div></div></div>
 <script>
 const CODE_QUEST_STORAGE_KEY='rumaisa-portfolio-code-quests-v1';
 const CODE_QUEST_XP=50;
@@ -358,6 +369,11 @@ function closeDetails(){
 }
 
 function openDetails(card){
+  const contactForm=document.getElementById('contactForm');
+  contactForm.hidden=true;
+  modalMeta.hidden=false;
+  modalText.hidden=false;
+  modalActions.hidden=false;
   modalLabel.textContent=card.dataset.detailType==='project'
     ? 'PROJECT DETAILS'
     : 'ACADEMIC & PROFESSIONAL DETAILS';
@@ -396,33 +412,36 @@ document.querySelectorAll('[data-detail-type]').forEach(card=>{
 });
 
 document.getElementById('emailButton').addEventListener('click',()=>{
-  openDetails({
-    dataset:{
-      detailType:'contact',
-      title:'Rumaisa Mukhtiar',
-      label:'EMAIL',
-      meta:'rumaisashaikh246@gmail.com',
-      description:'Click “Copy email address” to copy the address, or use “Open email app” to compose a message.'
-    }
-  });
-  modalActions.replaceChildren();
-  const copyButton=document.createElement('button');
-  copyButton.type='button';
-  copyButton.className='btn';
-  copyButton.textContent='Copy email address';
-  copyButton.addEventListener('click',async()=>{
-    try{
-      await navigator.clipboard.writeText('rumaisashaikh246@gmail.com');
-      copyButton.textContent='Email copied';
-    }catch(error){
-      copyButton.textContent='rumaisashaikh246@gmail.com';
-    }
-  });
-  const mailLink=document.createElement('a');
-  mailLink.className='btn secondary';
-  mailLink.href='mailto:rumaisashaikh246@gmail.com';
-  mailLink.textContent='Open email app';
-  modalActions.append(copyButton,mailLink);
+  document.getElementById('contactForm').reset();
+  modalLabel.textContent='CONTACT';
+  modalTitle.textContent='Send me a message';
+  modalMeta.textContent='rumaisashaikh246@gmail.com';
+  modalText.textContent='Fill in the details below. Your email app will open with the message ready to send.';
+  modalMeta.hidden=false;
+  modalText.hidden=false;
+  modalActions.hidden=true;
+  document.getElementById('contactForm').hidden=false;
+  modal.classList.add('open');
+  document.body.classList.add('modal-open');
+  document.getElementById('senderName').focus();
+});
+
+document.getElementById('contactForm').addEventListener('submit',event=>{
+  event.preventDefault();
+  const form=new FormData(event.currentTarget);
+  const name=String(form.get('name')).trim();
+  const senderEmail=String(form.get('email')).trim();
+  const subject=String(form.get('subject')).trim();
+  const message=String(form.get('message')).trim();
+  const body=[
+    'From: '+name,
+    'Email: '+senderEmail,
+    '',
+    message
+  ].join('\n');
+  const mailtoUrl='mailto:rumaisashaikh246@gmail.com?subject='+
+    encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  window.location.href=mailtoUrl;
 });
 
 document.getElementById('closeModal').addEventListener('click',closeDetails);
