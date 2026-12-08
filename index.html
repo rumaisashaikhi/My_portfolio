@@ -3,17 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Rumaisa Mukhtiar's portfolio exploring cybersecurity research, AI, and secure digital infrastructure.">
-<title>Rumaisa Mukhtiar | Cybersecurity Research</title>
+<meta name="description" content="Portfolio of Rumaisa Mukhtiar, an IT graduate focused on cybersecurity, AI-enabled threat intelligence, and secure digital infrastructure.">
+<meta name="theme-color" content="#090d19">
+<meta property="og:title" content="Rumaisa Mukhtiar | Cybersecurity & Research">
+<meta property="og:description" content="Explore Rumaisa Mukhtiar's projects, research interests, technical skills, and professional experience.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="researcher-avatar.png">
+<meta name="twitter:card" content="summary">
+<title>Rumaisa Mukhtiar | Cybersecurity & Research</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%236755dc'/><text x='32' y='43' text-anchor='middle' font-family='Arial' font-weight='700' font-size='34' fill='white'>RM</text></svg>">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="topbar">
   <a class="brand" href="#home">RM<span>.</span></a>
-  <nav aria-label="Main navigation"><a href="#about">About</a><a href="#portals">World</a><a href="#dashboard">Dashboard</a><a href="#projects">Quests</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main navigation"><a href="#about">About</a><a href="#portals">World</a><a href="#dashboard">Dashboard</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
   <span class="status">● PORTFOLIO ONLINE</span>
 </header>
-<main>
+<main id="main-content">
 <section class="hero" id="home">
   <div>
     <div class="eyebrow">CYBERSECURITY RESEARCH · AI · DIGITAL DEFENSE</div>
@@ -154,7 +162,7 @@
 </section>
 
 <section class="section" id="contact">
-  <div class="contact"><div><div class="eyebrow">CONTACT PORTAL / 07</div><h2>Let's connect.</h2><p class="sub">Open to cybersecurity opportunities, research discussions, graduate supervision enquiries, and professional collaboration.</p></div><div class="actions"><a class="btn" href="mailto:rumaisashaikh246@gmail.com">Email me ↗</a><a class="btn secondary" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a><a class="btn secondary" href="https://github.com/rumaisashaikhi" target="_blank" rel="noreferrer">GitHub</a></div></div>
+  <div class="contact"><div><div class="eyebrow">CONTACT PORTAL / 07</div><h2>Let's connect.</h2><p class="sub">Open to cybersecurity opportunities, research discussions, graduate supervision enquiries, and professional collaboration.</p></div><div class="actions"><a class="btn" href="mailto:rumaisashaikh246@gmail.com">Email me ↗</a><a class="btn secondary" href="https://github.com/rumaisashaikhi" target="_blank" rel="noreferrer">GitHub Profile</a></div></div>
 </section>
 <footer><span>© <span id="year"></span> Rumaisa Mukhtiar · Cybersecurity & Research</span><span>Built with curiosity and code.</span></footer>
 </main>
@@ -401,5 +409,16 @@ projectSearch.addEventListener('input',()=>{
 
 document.getElementById('year').textContent=new Date().getFullYear();
 const modal=document.getElementById('modal');document.getElementById('closeModal').onclick=()=>modal.classList.remove('open');modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+
+const navLinks=Array.from(document.querySelectorAll('nav a'));
+const observedSections=Array.from(document.querySelectorAll('main section[id]'));
+if('IntersectionObserver' in window){
+  const sectionObserver=new IntersectionObserver(entries=>{
+    const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
+    if(!visible) return;
+    navLinks.forEach(link=>link.classList.toggle('active',link.getAttribute('href')===('#'+visible.target.id)));
+  },{rootMargin:'-25% 0px -65%',threshold:[0.05,0.25,0.5]});
+  observedSections.forEach(section=>sectionObserver.observe(section));
+}
 </script>
 </body></html>

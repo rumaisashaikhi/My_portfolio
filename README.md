@@ -43,7 +43,7 @@ GitHub is the shared source of truth; changes do not sync automatically between 
 
 ## Before making it public
 
-- Replace the generic LinkedIn link in the Contact section with your profile URL.
+- Add a verified LinkedIn profile URL to the Contact section when available.
 - Verify employment dates, titles, descriptions, and project details.
 - Review the estimated skill percentages and edit them to match your confidence.
 - Confirm certification and award wording, and remove anything you do not want public.
