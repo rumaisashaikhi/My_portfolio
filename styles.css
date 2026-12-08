@@ -265,6 +265,7 @@ button.card{width:100%;font:inherit;text-align:left;color:inherit;cursor:pointer
 .close{border-width:1px;border-radius:8px}
 .modal-meta{color:#9ca9d2!important;font-size:.78rem;font-weight:800}
 .modal-actions{display:flex;align-items:center;margin-top:20px}
+.modal-actions[hidden]{display:none}
 .modal-status{padding:10px 12px;border:1px solid #39445f;border-radius:8px;color:#adb7cb;font-size:.76rem;font-weight:750}
 
 .actions .btn,.contact .actions .btn{background:#6755dc;border-color:#9c8bff;border-width:1px;border-radius:9px;box-shadow:0 5px 0 #382e78;color:#fff}
