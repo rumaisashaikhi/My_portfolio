@@ -285,7 +285,10 @@ button.card{width:100%;font:inherit;text-align:left;color:inherit;cursor:pointer
 .contact-form textarea{resize:vertical;min-height:110px}
 .contact-form input:focus,.contact-form textarea:focus{outline:2px solid #9384ff;outline-offset:2px}
 .contact-form .form-note{margin:5px 0 8px;color:#9da9c1;font-size:.78rem;line-height:1.55}
+.contact-form .form-status{margin:0 0 8px;padding:10px 12px;border:1px solid #39445f;border-radius:8px;color:#b8c5e0;font-size:.8rem;line-height:1.5}
+.contact-form .form-status[hidden]{display:none}
 .contact-form .btn{justify-self:start}
+.contact-form .btn:disabled{opacity:.65;cursor:wait}
 @media(max-width:540px){.contact-form .btn{width:100%}}
 
 .skip-link{position:absolute;left:16px;top:-60px;z-index:100;padding:10px 14px;border-radius:8px;background:#fff;color:#342a78;font-weight:900;transition:top .2s}

@@ -22,7 +22,7 @@ The page and avatar image use relative paths, so the project can be moved or hos
 - Use a focused responsive navigation and a concise professional profile.
 - Open project and education/certification cards for structured details.
 - Use direct Email, GitHub, and LinkedIn contact links.
-- Fill the contact form to open the visitor's email app with a pre-addressed, pre-filled message.
+- Submit the contact form for direct inbox delivery via FormSubmit; the first submission may require inbox verification.
 - Open experience entries to view role details and supporting letter status.
 - Search the project cards.
 - View estimated skill percentages in the Skill Tree.
