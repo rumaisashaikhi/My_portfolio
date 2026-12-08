@@ -267,6 +267,17 @@ button.card{width:100%;font:inherit;text-align:left;color:inherit;cursor:pointer
 .modal-actions{display:flex;align-items:center;margin-top:20px}
 .modal-status{padding:10px 12px;border:1px solid #39445f;border-radius:8px;color:#adb7cb;font-size:.76rem;font-weight:750}
 
+.actions .btn,.contact .actions .btn{background:#6755dc;border-color:#9c8bff;border-width:1px;border-radius:9px;box-shadow:0 5px 0 #382e78;color:#fff}
+.actions .btn.secondary,.contact .actions .btn.secondary{background:#6755dc;border-color:#9c8bff;box-shadow:0 5px 0 #382e78;color:#fff}
+.actions .btn:hover,.contact .actions .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.hero .actions{gap:12px}
+.timeline{display:grid;gap:14px}
+.timeline .event{width:100%;padding:18px;border:1px solid #29334d;border-radius:12px;background:#111827;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.timeline .event:before{display:none}
+.timeline .event:hover{border-color:#6978b4;transform:translateY(-2px)}
+.timeline .event:focus-visible{outline:3px solid #9384ff;outline-offset:4px}
+.timeline .event h3{margin:8px 0 6px}
+
 .skip-link{position:absolute;left:16px;top:-60px;z-index:100;padding:10px 14px;border-radius:8px;background:#fff;color:#342a78;font-weight:900;transition:top .2s}
 .skip-link:focus{top:12px}
 body{font-family:Inter,"Segoe UI",Arial,sans-serif}

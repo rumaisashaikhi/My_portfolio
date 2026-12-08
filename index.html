@@ -118,9 +118,9 @@
 <section class="section" id="experience">
   <div class="eyebrow">04 / EXPERIENCE</div><h2>Professional experience</h2>
   <div class="timeline">
-    <div class="event"><div class="tagline">NOV 2026 – PRESENT</div><h3>Management Trainee · IT Infrastructure — TATA Pakistan</h3><p>Developing practical experience in IT support, infrastructure operations, Active Directory, endpoint setup, user access, server environments, and IT documentation.</p></div>
-    <div class="event"><div class="tagline">2026</div><h3>Information Security Intern — UBL Fund Managers</h3><p>Exposure to GRC activities, IBM QRadar alert monitoring, risk monitoring, security policies, access controls, and vulnerability tracking.</p></div>
-    <div class="event"><div class="tagline">JUL – AUG 2025</div><h3>IT Intern, MIS & Core Banking — BankIslami</h3><p>Exposure to core banking operations, MIS reporting, log analysis, basic vulnerability assessment, system configuration checks, and database integrity activities.</p></div>
+    <button class="event detail-card" type="button" data-detail-type="experience" data-title="Management Trainee · IT Infrastructure" data-label="NOV 2026 – PRESENT" data-meta="TATA Pakistan" data-description="Developing practical experience in IT support, infrastructure operations, Active Directory, endpoint setup, user access, server environments, and IT documentation." aria-label="View experience details for TATA Pakistan"><span class="tagline">NOV 2026 – PRESENT</span><h3>Management Trainee · IT Infrastructure — TATA Pakistan</h3><p>IT support, infrastructure operations, Active Directory, endpoint setup, user access, servers, and documentation.</p><span class="card-link">View experience letter <span>↗</span></span></button>
+    <button class="event detail-card" type="button" data-detail-type="experience" data-title="Information Security Intern" data-label="2026" data-meta="UBL Fund Managers" data-description="Exposure to GRC activities, IBM QRadar alert monitoring, risk monitoring, security policies, access controls, and vulnerability tracking." aria-label="View experience details for UBL Fund Managers"><span class="tagline">2026</span><h3>Information Security Intern — UBL Fund Managers</h3><p>GRC activities, QRadar monitoring, risk and policy monitoring, access controls, and vulnerability tracking.</p><span class="card-link">View experience letter <span>↗</span></span></button>
+    <button class="event detail-card" type="button" data-detail-type="experience" data-title="IT Intern, MIS & Core Banking" data-label="JUL – AUG 2025" data-meta="BankIslami" data-description="Exposure to core banking operations, MIS reporting, log analysis, basic vulnerability assessment, system configuration checks, and database integrity activities." aria-label="View experience details for BankIslami"><span class="tagline">JUL – AUG 2025</span><h3>IT Intern, MIS & Core Banking — BankIslami</h3><p>Core banking operations, MIS reporting, log analysis, vulnerability assessment, configuration checks, and database integrity.</p><span class="card-link">View experience letter <span>↗</span></span></button>
   </div>
 </section>
 
@@ -160,7 +160,7 @@
 </section>
 
 <section class="section" id="contact">
-  <div class="contact"><div><div class="eyebrow">07 / CONTACT</div><h2>Let’s talk.</h2><p class="sub">Open to cybersecurity opportunities, research discussions, graduate supervision enquiries, and professional collaboration.</p></div><div class="actions"><a class="btn" href="mailto:rumaisashaikh246@gmail.com" aria-label="Email Rumaisa">Email</a><a class="btn secondary" href="https://github.com/rumaisashaikhi" target="_blank" rel="noreferrer" aria-label="Visit Rumaisa's GitHub profile">GitHub</a><a class="btn secondary" href="https://www.linkedin.com/in/rumaisa-shaikh/" target="_blank" rel="noreferrer" aria-label="Visit Rumaisa's LinkedIn profile">LinkedIn</a></div></div>
+  <div class="contact"><div><div class="eyebrow">07 / CONTACT</div><h2>Let’s talk.</h2><p class="sub">Open to cybersecurity opportunities, research discussions, graduate supervision enquiries, and professional collaboration.</p></div><div class="actions"><button class="btn" id="emailButton" type="button" aria-label="Show Rumaisa's email address">Email</button><a class="btn" href="https://github.com/rumaisashaikhi" target="_blank" rel="noreferrer" aria-label="Visit Rumaisa's GitHub profile">GitHub</a><a class="btn" href="https://www.linkedin.com/in/rumaisa-shaikh/" target="_blank" rel="noreferrer" aria-label="Visit Rumaisa's LinkedIn profile">LinkedIn</a></div></div>
 </section>
 <footer><span>© <span id="year"></span> Rumaisa Mukhtiar · Cybersecurity & Research</span><span>Built with curiosity and code.</span></footer>
 </main>
@@ -393,6 +393,36 @@ function openDetails(card){
 
 document.querySelectorAll('[data-detail-type]').forEach(card=>{
   card.addEventListener('click',()=>openDetails(card));
+});
+
+document.getElementById('emailButton').addEventListener('click',()=>{
+  openDetails({
+    dataset:{
+      detailType:'contact',
+      title:'Rumaisa Mukhtiar',
+      label:'EMAIL',
+      meta:'rumaisashaikh246@gmail.com',
+      description:'Click “Copy email address” to copy the address, or use “Open email app” to compose a message.'
+    }
+  });
+  modalActions.replaceChildren();
+  const copyButton=document.createElement('button');
+  copyButton.type='button';
+  copyButton.className='btn';
+  copyButton.textContent='Copy email address';
+  copyButton.addEventListener('click',async()=>{
+    try{
+      await navigator.clipboard.writeText('rumaisashaikh246@gmail.com');
+      copyButton.textContent='Email copied';
+    }catch(error){
+      copyButton.textContent='rumaisashaikh246@gmail.com';
+    }
+  });
+  const mailLink=document.createElement('a');
+  mailLink.className='btn secondary';
+  mailLink.href='mailto:rumaisashaikh246@gmail.com';
+  mailLink.textContent='Open email app';
+  modalActions.append(copyButton,mailLink);
 });
 
 document.getElementById('closeModal').addEventListener('click',closeDetails);
