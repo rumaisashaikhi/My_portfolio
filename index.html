@@ -432,7 +432,13 @@ function openDetails(card){
 }
 
 document.querySelectorAll('[data-detail-type]').forEach(card=>{
-  card.addEventListener('click',()=>openDetails(card));
+  card.addEventListener('click',()=>{
+    if(card.dataset.detailType==='project'&&card.dataset.projectUrl){
+      window.open(card.dataset.projectUrl,'_blank','noopener,noreferrer');
+      return;
+    }
+    openDetails(card);
+  });
 });
 
 document.getElementById('emailButton').addEventListener('click',()=>{
